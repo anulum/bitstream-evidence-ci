@@ -20,6 +20,7 @@ BITSTREAM-EVIDENCE-CI — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/bitstream-evidence-ci)](https://api.reuse.software/info/github.com/anulum/bitstream-evidence-ci)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17572/badge)](https://www.bestpractices.dev/projects/17572)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24981888.svg)](https://doi.org/10.5281/zenodo.24981888)
 
 Bitstream Evidence CI is being built to preserve source-pinned FPGA build attempts, exact tool-reported metrics and independently checked rebuild decisions. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed build-evidence package, vendor build runner, public build-evidence command or qualified bitstream result.
 
@@ -47,7 +48,7 @@ A complete future run binds exact input and environment identities, target and t
 
 ## Documentation and support
 
-[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's scope. No hosted service, package release, DOI, reproducible vendor build, device measurement or performance advantage is claimed.
+[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's scope. No hosted service, package release, reproducible vendor build, device measurement or performance advantage is claimed.
 
 ## Licence
 
