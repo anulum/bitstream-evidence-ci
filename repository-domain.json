@@ -12,10 +12,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "BITSTREAM-EVIDENCE-CI",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "ba2c37a9575c480f98f15c73bfc6668c71481e133c6eb01aed8a24a4ea32b8f3",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "e100cb7dfc8ede1a8f6765590e2c9596eaea1cbb001a3179856f16c65c18f828",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

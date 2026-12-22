@@ -34,7 +34,7 @@ Bitstream Evidence CI is part of the **SC Neuromorphic Computing Systems** group
 
 This project owns the planned complete build-input admission, version-specific adapter, attempt capture, exact report interpretation, rebuild comparison and immutable build-history semantics. Evidence Manifest Toolkit owns shared evidence assembly and verification. Experiment Ledger owns generic experiment storage. Existing source projects retain their RTL, Tcl, generator and CI implementations.
 
-Libero is the first intended vendor adapter. Later Vivado and Quartus adapters need their own actual source, tool, report and output-stage qualification. A synthesis checkpoint, netlist, presence/version probe or screenshot is not a successfully produced final programming artifact.
+Libero is the first intended vendor adapter. Later Vivado and Quartus adapters need their own actual source, tool, report and output-stage qualification. A synthesis checkpoint, netlist, presence/version probe or screenshot is not a successfully produced final programming artefact.
 
 ## Current tooling
 
@@ -44,7 +44,7 @@ Use the exact development environment in [Contributing](CONTRIBUTING.md). Named 
 
 ## Intended evidence
 
-A complete future run binds exact input and environment identities, target and toolchain, a unique attempt, raw required reports, explicit success/failure and final artifact identity. Exact printed timing/resource/power values retain their complete cohorts and units. Release acceptance requires actual independently captured rebuild comparison and an external policy/baseline; recording a failed attempt remains a successful recording operation.
+A complete future run binds exact input and environment identities, target and toolchain, a unique attempt, raw required reports, explicit success/failure and final artefact identity. Exact printed timing/resource/power values retain their complete cohorts and units. Release acceptance requires actual independently captured rebuild comparison and an external policy/baseline; recording a failed attempt remains a successful recording operation.
 
 ## Documentation and support
 
@@ -80,6 +80,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

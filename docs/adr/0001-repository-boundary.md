@@ -12,7 +12,7 @@ BITSTREAM-EVIDENCE-CI — repository foundation
 
 ## Context
 
-A tool version string, successful process exit, report screenshot or synthesis checkpoint does not establish complete build provenance, final artifact identity, reproducibility or release eligibility. Existing source projects need independent consumers that retain these distinctions.
+A tool version string, successful process exit, report screenshot or synthesis checkpoint does not establish complete build provenance, final artefact identity, reproducibility or release eligibility. Existing source projects need independent consumers that retain these distinctions.
 
 ## Decision
 

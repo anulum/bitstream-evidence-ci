@@ -24,4 +24,4 @@ The native documentation includes all seven original root policies directly, wit
 
 ## Evidence limits
 
-Source byte identity differs from installed behavior, reproducible builds and current vulnerability findings. Static workflow checks differ from hosted execution. Exact report decimals do not establish physical accuracy. Recorded failure differs from release acceptance. No remote, DOI, release, actual vendor execution, hardware observation or performance advantage follows from this source tree. See [architecture](ARCHITECTURE.md) and [contribution requirements](CONTRIBUTING.md).
+Source byte identity differs from installed behaviour, reproducible builds and current vulnerability findings. Static workflow checks differ from hosted execution. Exact report decimals do not establish physical accuracy. Recorded failure differs from release acceptance. No remote, DOI, release, actual vendor execution, hardware observation or performance advantage follows from this source tree. See [architecture](ARCHITECTURE.md) and [contribution requirements](CONTRIBUTING.md).

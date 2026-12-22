@@ -19,7 +19,7 @@ The repository contains metadata, source-provenance, workflow, dependency-alignm
 | Component | Responsibility | Required evidence |
 | --- | --- | --- |
 | Pin admission | Complete source, generated/dirty inputs, tools, patches, IP, target, settings and portable environment | Exact source/tool identities and a separately admitted detached seal |
-| First Libero adapter | Actual version-specific commands, stages, raw reports and final programming artifact | Installed/licensed real format, worker and build qualification |
+| First Libero adapter | Actual version-specific commands, stages, raw reports and final programming artefact | Installed/licensed real format, worker and build qualification |
 | Attempts and capture | Unique bounded attempts with complete required outputs and truthful failure | Original raw bytes, exit/outcome, times and complete population |
 | Exact metrics and gates | Finite decimal-to-rational conversion, units, complete cohorts and external policy/baseline | Independent arithmetic, raw equality and edge/refusal evidence |
 | Rebuild comparison | Compare two existing actual attempts under admitted pin and scope | Final raw bytes/digests and prior authority for explained divergence |

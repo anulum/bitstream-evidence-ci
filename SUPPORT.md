@@ -10,7 +10,7 @@ BITSTREAM-EVIDENCE-CI — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, model execution service, installation support commitment or qualified driver. Do not rely on planned comparisons for a numerical or deployment decision.
 
