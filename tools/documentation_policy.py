@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/bitstream-evidence-ci/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "b06d00fe5f07a24a7c1be5c5b932c33b8fd513cd22cc4e62f027812b014e4cef",
-    "tools/documentation_hooks.py": "14c9888ab0465167504a8a1d79a1d767dd562ffe841f6dbb10ce2de0c70e06c1",
+    "mkdocs.yml": "27fd9bd5d1263941a14f97c2f03d2498339a09c0adac915193ed855c7263d3e8",
+    "tools/documentation_hooks.py": "746bc6b04e8fe0bb21dac22a06e9bf8012411a77cfdc8262c5e1497cddb47025",
     "CITATION.cff": "d4aaa3dc83efd86d5b729cd25d6e6b14f1ab2d73e136bfd4389668d24dc3d807",
     ".zenodo.json": "051577465132ab56fdd45ed40f0dd760e0cc82d9302885672763941502c26efa",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
