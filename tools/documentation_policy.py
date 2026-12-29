@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/bitstream-evidence-ci/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "27fd9bd5d1263941a14f97c2f03d2498339a09c0adac915193ed855c7263d3e8",
-    "tools/documentation_hooks.py": "746bc6b04e8fe0bb21dac22a06e9bf8012411a77cfdc8262c5e1497cddb47025",
+    "tools/documentation_hooks.py": "31924d3a6dc13828589e4c1d7b813b4f410754b15ea59e8ce03dc93b4a66ff44",
     "CITATION.cff": "d4aaa3dc83efd86d5b729cd25d6e6b14f1ab2d73e136bfd4389668d24dc3d807",
     ".zenodo.json": "051577465132ab56fdd45ed40f0dd760e0cc82d9302885672763941502c26efa",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
