@@ -35,6 +35,7 @@ mkdir -p .tool-cache/tmp .tool-cache/pre-commit
 export TMPDIR="$PWD/.tool-cache/tmp"
 export UV_CACHE_DIR="$(uv cache dir)"
 export UV_LINK_MODE=hardlink
+export UV_PYTHON_INSTALL_DIR="$PWD/.tool-cache/python"
 export PRE_COMMIT_HOME="$PWD/.tool-cache/pre-commit"
 export PYTHONDONTWRITEBYTECODE=1
 uv venv --python 3.13.18 .venv
