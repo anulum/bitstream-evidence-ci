@@ -22,7 +22,7 @@ REPOSITORY_NAME = "BITSTREAM-EVIDENCE-CI"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/bitstream-evidence-ci"
-LOCK_SHA256 = "c6b0b682ecdd12b8c517ed798af0ed4b3497975a1b6e935d4fa861e52c26f5c3"
+LOCK_SHA256 = "96e3a770d13a49237c8fcee564c91acf9a9064f6e5d76f4662a172ca51efb495"
 MAX_INPUT_BYTES = 1_048_576
 
 
