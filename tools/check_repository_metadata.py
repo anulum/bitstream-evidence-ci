@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # BITSTREAM-EVIDENCE-CI — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "BITSTREAM-EVIDENCE-CI"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/bitstream-evidence-ci"
-LOCK_SHA256 = "96e3a770d13a49237c8fcee564c91acf9a9064f6e5d76f4662a172ca51efb495"
+LOCK_SHA256 = "73f3fc69423e4f809a5c7cd0324e0b46a94498c59bc5ee48322508f2c9ab2d7c"
 MAX_INPUT_BYTES = 1_048_576
 
 
